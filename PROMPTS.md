@@ -40,7 +40,9 @@
 - **關卡**:L3 count_pass / min_max
 - **我的 Prompt**:
   ```
-  (貼上你對 AI 說的話)
+  請幫我完成src/grade.c裡的int count_pass(int a[],int n)，用迴圈走訪陣列，計算並回傳分數大於等於60分的及格人數。請簡短說明迴圈邏輯。
+
+  請幫我完成src/grade.c裡的void min_max(int a[],int n,int *min,int *max)，先設*min= *max=a[0]再用迴圈找出陣列中的最小值和最大值。請用解釋為什麼參數要寫*min而不是min?
   ```
 - **AI 給的程式有沒有直接能用?**
 - **我修改了什麼?**
